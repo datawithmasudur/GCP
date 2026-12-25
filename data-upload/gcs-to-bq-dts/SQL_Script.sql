@@ -1,6 +1,6 @@
--- TRUNCATE TABLE `upbeat-math-480123-r1.demo_dataset.customers`;
+-- TRUNCATE TABLE `YOUR-OWN-PROJECT-ID.demo_dataset.customers`;
 
-CREATE TABLE `upbeat-math-480123-r1.demo_dataset.customers`
+CREATE TABLE `YOUR-OWN-PROJECT-ID.demo_dataset.customers`
 	(
 	  customer_id INT64,
 	  name STRING,
@@ -10,4 +10,4 @@ CREATE TABLE `upbeat-math-480123-r1.demo_dataset.customers`
 	  is_premium BOOL
 	);
 
-SELECT * FROM `upbeat-math-480123-r1.demo_dataset.customers`;
+SELECT * FROM `YOUR-OWN-PROJECT-ID.demo_dataset.customers`;

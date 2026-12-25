@@ -18,10 +18,10 @@ def run():
         (
             pipeline
             | 'Read from PubSub' >> beam.io.ReadFromPubSub(
-                subscription='projects/upbeat-math-480123-r1/subscriptions/sales-events-sub')
+                subscription='projects/YOUR-OWN-PROJECT-ID/subscriptions/sales-events-sub')
             | 'Parse JSON' >> beam.Map(parse_message)
             | 'Write to BigQuery' >> beam.io.WriteToBigQuery(
-                'upbeat-math-480123-r1:sales_dataset.streaming_sales',
+                'YOUR-OWN-PROJECT-ID:sales_dataset.streaming_sales',
                 schema=table_schema,
                 write_disposition=beam.io.BigQueryDisposition.WRITE_APPEND,
                 create_disposition=beam.io.BigQueryDisposition.CREATE_IF_NEEDED,

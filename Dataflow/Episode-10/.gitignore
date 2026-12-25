@@ -1,0 +1,19 @@
+.dataflow-env/
+keys/
+*-key.json
+__pycache__/
+.pytest_cache/
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform.lock.hcl
+
+activate.ps1
+input.txt
+output-00000-of-00001
+hello_world_pipeline.py
+csv_to_bigquery_pipeline.py
+pubsub_to_bigquery_pipeline.py
+pubsub_windowed_pipeline.py

@@ -54,7 +54,7 @@ def run():
                 'gs://dataflow_demo_bucket/sales_data.csv', skip_header_lines=1)
             | 'Parse CSV' >> beam.Map(parse_csv)
             | 'Write to BigQuery' >> beam.io.WriteToBigQuery(
-                'upbeat-math-480123-r1:sales_dataset.sales_table',
+                'YOUR-OWN-PROJECT-ID:sales_dataset.sales_table',
                 schema=table_schema,
                 write_disposition=beam.io.BigQueryDisposition.WRITE_APPEND,
                 create_disposition=beam.io.BigQueryDisposition.CREATE_IF_NEEDED

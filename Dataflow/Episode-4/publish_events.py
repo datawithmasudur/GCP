@@ -3,7 +3,7 @@ import time
 import random
 from google.cloud import pubsub_v1
 
-project_id = "upbeat-math-480123-r1"
+project_id = "YOUR-OWN-PROJECT-ID"
 topic_id = "sales-events"
 
 publisher = pubsub_v1.PublisherClient()
